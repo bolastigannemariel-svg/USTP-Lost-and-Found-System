@@ -1,0 +1,9 @@
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+first-login.txt
+.env
+*.log
+__pycache__/

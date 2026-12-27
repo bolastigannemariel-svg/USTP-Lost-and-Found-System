@@ -1,0 +1,11 @@
+name: ustp-lost-found
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - records:/data
+    restart: unless-stopped
+volumes:
+  records:
